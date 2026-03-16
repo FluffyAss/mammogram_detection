@@ -1,0 +1,7 @@
+path: C:/Users/APIN/PycharmProjects/mag_mammogram_detection/data/processed/patches/yolo
+train: C:/Users/APIN/PycharmProjects/mag_mammogram_detection/data/processed/patches/yolo/images/train
+val: C:/Users/APIN/PycharmProjects/mag_mammogram_detection/data/processed/patches/yolo/images/test
+test:  # Optional
+
+names:
+  0: lesion

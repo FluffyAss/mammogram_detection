@@ -1,0 +1,83 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+
+# ===== Virtual Environments =====
+.venv/
+venv/
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ===== Antigravity / Gemini agent =====
+.agents/
+.gemini/
+
+# ===== Raw datasets (too large for git) =====
+data/raw/
+
+# ===== Epoch checkpoints =====
+data/processed/checkpoints/
+
+# ===== Dataset caches & processed images =====
+data/processed/ddsm_cache/
+data/processed/ddsm_clean_cache/
+data/processed/clean_full_dataset/
+data/processed/clean_full_dataset_512/
+data/processed/crops_dataset/
+data/processed/patches/
+data/processed/yolo_dataset/
+
+# ===== Redundant/old model weights (keep only best used in pipeline) =====
+data/processed/classifier_best.pth
+data/processed/classifier_final.pth
+data/processed/classifier_clean_final.pth
+data/processed/classifier_combined_best.pth
+data/processed/classifier_combined_final.pth
+data/processed/classifier_ddsm_best.pth
+data/processed/classifier_ddsm_final.pth
+data/processed/classifier_patches_best.pth
+data/processed/classifier_convnext_best.pth
+data/processed/crop_classifier_best.pth
+data/processed/unet_ddsm_final.pth
+
+# ===== Pretrained base YOLO weights (downloadable, not our trained models) =====
+src/training/yolov8n.pt
+src/training/yolov8m.pt
+src/training/yolo26n.pt
+
+# ===== TensorBoard / training runs =====
+src/training/runs/
+
+# ===== Generated images & debug visualizations =====
+*.png
+*.jpg
+*.jpeg
+*.mp4
+
+# ===== Debug files & directories =====
+debug_cleaning/
+debug_cleaning_verification/
+DEBUG_LOG.md
+
+# ===== Large binary / wheel files =====
+*.whl
+*.onnx
+
+# ===== CSV output files =====
+*.csv
+
+# ===== OS files =====
+Thumbs.db
+.DS_Store
+
+# ===== Misc =====
+activator_avesunidu99.ps1

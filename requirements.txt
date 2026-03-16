@@ -1,0 +1,23 @@
+# Core
+numpy
+pandas
+opencv-python
+scikit-learn
+matplotlib
+pillow
+tqdm
+
+# Medical imaging
+pydicom
+
+# Deep Learning
+torch
+torchvision
+timm
+ultralytics
+xgboost
+albumentations
+
+# Data augmentation & utilities
+scipy
+seaborn
